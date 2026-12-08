@@ -1,0 +1,11 @@
+{
+  "source_rows": 9576,
+  "cleaned_rows": 9463,
+  "duplicate_rows_removed": 113,
+  "missing_values_after_cleaning": {},
+  "median_mileage": 129.0,
+  "median_price": 9500.0,
+  "median_engine_volume": 2.0,
+  "top_car_make": "Volkswagen",
+  "top_car_count": 927
+}
